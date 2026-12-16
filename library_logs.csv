@@ -1,0 +1,11 @@
+Book Code,Book Title,Author,Physical Location,Current Status,Issued To,Due Date,Times Used
+AC,Analog Circuits,Sedra & Smith,Cupboard_1,in_transit,S2500023,2026-10-30T14:28:50+00:00,1
+ADC,Analog and Digital Communication,Simon Haykin,Cupboard_1,available,—,—,0
+CN,Computer Networks,Andrew S. Tanenbaum,Cupboard_2,available,—,—,0
+CS,Control Systems,Norman Nise,Cupboard_1,available,—,—,0
+EDC,Electronic Devices and Circuits,Boylestad & Nashelsky,Cupboard_1,available,—,—,0
+ES,Embedded Systems,Raj Kamal,Cupboard_2,available,—,—,0
+FOC,Fiber Optic Communications,Gerd Keiser,Cupboard_2,available,—,—,0
+IOT,Internet of Things,Arshdeep Bahga,Cupboard_2,available,—,—,0
+NT,Network Theory,Van Valkenburg,Cupboard_1,available,—,—,0
+RASC,Radar and Satellite Communications,Merrill Skolnik,Cupboard_2,available,—,—,0
